@@ -52,6 +52,7 @@ Cummins Power Generation Inc.,3,1459000000.0
 Vigor Marine LLC,21,1375402466.0
 Marathon Petroleum Co. LP,5,1372845720.0
 BlueForge Alliance,2,1350744520.0
+"Atlantic Diving Supply Inc., doing business as ADS",4,1324000000.0
 Crowley Government Services Inc.,11,1307361461.0
 Barnard Construction Co.,2,1291304841.0
 The Aerospace Corp.,3,1272899909.0
@@ -111,7 +112,6 @@ Longbow LLC,6,833586584.0
 Petromax Refining Co. LLC,2,817121191.0
 International Auto Logistics LLC,2,814312085.0
 Hensel Phelps Construction Co.,22,805904600.0
-"Atlantic Diving Supply Inc., doing business as ADS",3,800000000.0
 Noble Supply and Logistics,4,787500000.0
 Great Lakes Dredge & Dock Co. LLC,23,786797369.0
 Casual Performance Inc.,1,763082470.0
@@ -491,6 +491,7 @@ Epsilon Inc.,1,184506693.0
 Tecolote Research Inc.,4,182252168.0
 Solipsys Corp.,1,182000000.0
 Foster-Caviness Inc.,1,181875000.0
+Culmen International LLC,6,181745560.0
 University of Southern California,1,181318668.0
 Great Lakes Dock and Dredge Co. LLC,2,180854998.0
 M M Manufacturing LLC,9,180276429.0
@@ -1132,7 +1133,6 @@ PAF Electrical Inc.,1,56977894.0
 VSolvit LLC,5,56921058.0
 Knight Construction & Supply,1,56839500.0
 Tunista Logistics Solutions LLC,3,56802432.0
-Culmen International LLC,5,56745560.0
 SimVentions Inc.,2,56699918.0
 WULCO Inc.,1,56579967.0
 Hendrickson Transportation LLC,2,56533173.0
@@ -1482,6 +1482,7 @@ Maness Veteran Medical LLC,1,41000000.0
 Essex Industries,1,40967670.0
 Carapace Armor Technology LLC,1,40707157.0
 SCI Technology Inc.,1,40701910.0
+Power Works Industries Inc.,1,40653864.0
 Birmingham Industrial Construction LLC,2,40652756.0
 NewVac LLC,3,40646546.0
 DeciBel Research Inc.,1,40588656.0
@@ -1523,6 +1524,7 @@ American Petroleum Tanker LLC,1,39375000.0
 Walsh Services Solutions LLC,1,39304987.0
 "Federal Contracting Inc., doing business as Bryan Construction",1,39264803.0
 TRC Government Services LLC,2,39261114.0
+Data Monitor Systems Inc.,2,39209026.0
 Hadrian Automation Inc.,1,39200000.0
 Spectral Labs Inc.,1,39100000.0
 Omega Foundation Services Inc.,2,39082241.0
@@ -1564,6 +1566,7 @@ Gargiulo Produce Inc.,1,37272000.0
 Bascom Hunter Technologies Inc.,2,37171905.0
 Ocenco Inc.,1,37084430.0
 Lawelawe Defense Inc.,1,37083917.0
+MilSup LLC,2,36983081.0
 Empower AI Inc.,1,36948964.0
 Airborne Systems North America,2,36696011.0
 Pomp's Tire Service Inc.,3,36693836.0
@@ -1720,6 +1723,7 @@ Katmai Global Solutions LLC,3,31360944.0
 FlightSafety Defense Corp.,3,31344653.0
 Seemann Composites LLC.,1,31315866.0
 Contract Award ICR Inc.,1,31307935.0
+Lion Vallen Industries,3,31266269.0
 Air Center San Diego LLC,1,31129656.0
 Smart Munitions Expert Solutions Inc.,1,31124838.0
 PCX Aerosystems-Manchester LLC,2,31101421.0
@@ -1892,7 +1896,6 @@ Pacific Defense Strategies Inc.,2,26538838.0
 Lord Corp.,2,26538076.0
 Kraemer North America LLC,2,26531530.0
 Environmental Tectonics Corp.,1,26482195.0
-Data Monitor Systems Inc.,1,26393814.0
 Analytic Services Inc.,3,26354839.0
 Continuous Solutions Inc.,1,26238029.0
 ARServices Ltd.,1,26231225.0
@@ -2257,7 +2260,6 @@ Verathon Inc.,1,19800000.0
 Virginia International Terminals LLC,1,19778309.0
 Atlas Painting and Sheeting Corp.,1,19690000.0
 Davis Memorial Goodwill Industries,1,19644897.0
-Lion Vallen Industries,2,19630549.0
 Brymak & Associates Inc.,1,19601556.0
 Trend Construction Inc.,4,19596566.0
 CAE United States of America Inc.,1,19575000.0
@@ -2748,7 +2750,6 @@ Skupien Solutions LLC,1,12000000.0
 Salmons Dredging Corp.,1,12000000.0
 Jade Creek Construction LLC,2,11990774.0
 Hawkins Glass Wholesalers LLC,1,11985000.0
-MilSup LLC,1,11983081.0
 Zak Dirt Inc.,1,11981350.0
 K&K JL Services Inc.,1,11969643.0
 Greenbrier Government Solutions Inc.,1,11965065.0
