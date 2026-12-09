@@ -48,8 +48,8 @@ Dynetics Inc.,9,1503778372.0
 Cardinal Health,1,1500444621.0
 BP Products North America Inc.,3,1496697460.0
 Cummins Power Generation Inc.,3,1459000000.0
+Vigor Marine LLC,22,1395124444.0
 "The Applied Research Laboratory, Pennsylvania State University",1,1390000000.0
-Vigor Marine LLC,21,1375402466.0
 Marathon Petroleum Co. LP,5,1372845720.0
 BlueForge Alliance,2,1350744520.0
 "Atlantic Diving Supply Inc., doing business as ADS",4,1324000000.0
@@ -129,6 +129,7 @@ Placid Refining Co. LLC,3,696405465.0
 National Aerospace Solutions LLC,2,691980245.0
 The University of Dayton Research Institute,5,677458963.0
 Express Scripts Inc.,1,670604289.0
+Weeks Marine Inc.,25,659371667.0
 Dynetics,2,654832452.0
 1080 Constructors,1,654316365.0
 Collins Elbit Vision Systems LLC,4,652352910.0
@@ -136,7 +137,6 @@ M. A. Mortenson Co.,2,647493320.0
 Core Tech-HDCC-Kajima LLC,5,646364521.0
 Global Military Products Inc.,2,639828024.0
 Heil Trailer International LLC,2,637712457.0
-Weeks Marine Inc.,24,625905867.0
 Integration Innovation Inc.,5,624027339.0
 UES Inc.,4,608999939.0
 Sodexo Management Inc.,5,608201138.42
@@ -482,6 +482,7 @@ BRZ Investment & Consulting LLC,4,192910773.0
 Kiewit Infrastructure Co.,1,192844000.0
 Loc Performance Products LLC,5,192653954.0
 Hologic Sales and Service LLC,2,188301460.0
+"Korte Construction Co., doing business as The Korte Co.",7,187955994.0
 Curtin Maritime Corp.,10,187719258.0
 Phoenix Air Group Inc.,3,187469360.9
 Prism Maritime LLC,5,186731342.0
@@ -700,7 +701,6 @@ Shift5 Inc.,3,108900000.0
 "Goodrich Corp., doing business as Collins Aerospace",4,107304525.0
 Advanced Acoustic Concepts LLC,6,106970673.0
 D-2 Inc.,1,106531487.0
-"Korte Construction Co., doing business as The Korte Co.",6,106114818.0
 Alon USA LP,1,105685589.0
 NRG Business Marketing LLC,5,105501315.0
 Skookum Educational Programs,3,105171291.0
@@ -876,6 +876,7 @@ Foster Fuels Inc.,1,87401318.0
 MANCON LLC,1,87272727.0
 Avion Solutions Inc.,1,87223150.0
 Halvik Corp.,1,87134131.0
+Central Maine Power,2,87065000.0
 Sysco Raleigh LLC,1,86967998.0
 "Freeman Holdings of Hawaii LLC, doing business as Million Air Honolulu",1,86689562.0
 Akiak NS LLC,2,86564420.0
@@ -1421,7 +1422,6 @@ Moebius Solutions Inc.,2,44170112.0
 BRZ Investments and Consulting,1,44151561.0
 Forward Slope Inc.,4,44112545.0
 Savvee Inc.,1,44092088.0
-Central Maine Power,1,44000000.0
 Messer,1,43986970.0
 Triumvirate Environmental Inc.,1,43917192.0
 Alliant Healthcare Products,1,43750000.0
@@ -1438,6 +1438,7 @@ Intellect Solutions Inc.,1,43381040.0
 W.S. Darley & Co.,1,43377568.0
 Arctic Slope Regional Corp. Federal System Solutions LLC,1,43346917.0
 Sumaria Systems LLC,2,43197044.0
+Solution Engineering Associates Inc.,1,43167833.0
 1st Coast Cargo Inc.,2,43141260.0
 Kearfott Corp.,2,43071000.0
 High Bridge Solutions LLC,1,43038186.0
@@ -1872,6 +1873,7 @@ APTIM Federal Services LLC,3,27246101.0
 Rouxbe Global Food Group Inc.,2,27192260.0
 Trofholz Technologies Inc.,1,27100000.0
 American Fuel Cell and Coated Fabrics Co. LLC,2,27076147.0
+TC Chemical LLC,1,27059916.0
 SeaShield Technologies LLC,1,27041424.0
 ACMT Inc.,2,27029250.0
 American Water Military Services LLC,1,27021246.0
@@ -2299,6 +2301,7 @@ Agrippa Industries Inc.,1,18997203.0
 Iron Mountain Solutions LLC,1,18991952.0
 OnTime Networks LLC,1,18990710.0
 Inversion Space Co.,1,18973049.0
+Gosiger Holdings Inc.,1,18933353.0
 "Sterling BV Inc., doing business as Sterling Foods",1,18930000.0
 "Loc Performance Products LLC, doing business as American Rheinmetall",1,18917898.0
 Southwind Construction Services LLC,3,18912619.0
@@ -2400,6 +2403,7 @@ Place Services Inc.,1,17179200.0
 CIRCOR Pumps North America LLC,1,17174262.0
 Bilbro Construction Co. Inc.,1,17163700.0
 Union Paving & Construction Co. Inc.,1,17154700.0
+VersAbility Resources Inc.,1,17147186.0
 Indianapolis Aviation Partners,1,17108609.0
 Attalon Inc.,1,17100450.0
 Allison Park Contractors Inc.,1,17055100.0
@@ -3077,6 +3081,7 @@ Panhandle Power Solutions LLC,2,9669240.0
 Microwave Power Products,1,9658872.0
 Carbon 9 Defense LLC,1,9654861.0
 "Symetrics Industries LLC, doing business as Extant Aerospace Inc.",1,9652500.0
+STONEWALL DEFENSE LLC,1,9649999.0
 Minnesota Department of Employment and Economic Development,1,9638256.0
 Technologies LLC,1,9636523.0
 Ruby-Collins Inc.,1,9629548.0

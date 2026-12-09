@@ -697,4 +697,5 @@ article_id,slug_date,source_url,archive_url,status,fetched_at,error
 4662936,2026-12-02,https://www.war.gov/News/Contracts/Contract/Article/4662936/contracts-for-dec-2-2026/,https://web.archive.org/web/20261202223005/https://www.war.gov/News/Contracts/Contract/Article/4662936/contracts-for-dec-2-2026/,fetched,2026-12-03T16:08:38+00:00,
 4668394,2026-12-03,https://www.war.gov/News/Contracts/Contract/Article/4668394/contracts-for-dec-3-2026/,,waiting_for_archive,,
 4669283,2026-12-04,https://www.war.gov/News/Contracts/Contract/Article/4669283/contracts-for-dec-4-2026/,https://web.archive.org/web/20261206163510/https://www.war.gov/News/Contracts/Contract/Article/4669283/contracts-for-dec-4-2026/,fetched,2026-12-08T03:15:29+00:00,
-4670356,2026-12-07,https://www.war.gov/News/Contracts/Contract/Article/4670356/contracts-for-dec-7-2026/,,waiting_for_archive,,
+4670356,2026-12-07,https://www.war.gov/News/Contracts/Contract/Article/4670356/contracts-for-dec-7-2026/,https://web.archive.org/web/20261208042803/https://www.war.gov/News/Contracts/Contract/Article/4670356/contracts-for-dec-7-2026/,fetched,2026-12-09T00:24:59+00:00,
+4671661,2026-12-08,https://www.war.gov/News/Contracts/Contract/Article/4671661/contracts-for-dec-8-2026/,,waiting_for_archive,,

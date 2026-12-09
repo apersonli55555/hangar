@@ -732,5 +732,6 @@ date,status
 2026-12-02,have
 2026-12-03,waiting_for_archive
 2026-12-04,have
-2026-12-07,waiting_for_archive
-2026-12-08,missing
+2026-12-07,have
+2026-12-08,waiting_for_archive
+2026-12-09,missing
