@@ -242,7 +242,7 @@ Fortress Government Solutions LLC,2,412823120.0
 Cummins Inc.,1,410870198.0
 JCB Inc.,6,410864420.0
 Burlington Industries LLC,5,406469342.0
-AECOM Technical Services Inc.,35,400717672.0
+AECOM Technical Services Inc.,36,400717672.0
 Cleveland-Cliffs Steel Corp.,1,400000000.0
 DGCI Corp.,1,397716480.0
 TRU Simulation + Training,1,396000000.0
@@ -296,6 +296,7 @@ Science Application International Corp.,3,328626674.0
 AAR Government Services Inc.,6,327136643.0
 TOTE Services Inc.,2,326718803.0
 Ultra Electronics Ocean Systems Inc.,9,325115311.0
+Cherokee Nation Government Solutions LLC,6,322446175.0
 Safran Defense and Space Inc.,2,322014381.0
 Husky Marketing & Supply Co.,3,321858723.0
 LOC Performance Products LLC,5,321851361.0
@@ -336,7 +337,6 @@ Texas Workforce Commission,2,282185444.0
 Thomas Instrument,3,277203097.0
 Range Generation Next LLC,6,277176148.25
 South Carolina Commission for the Blind,2,275148556.0
-Cherokee Nation Government Solutions LLC,5,274764423.0
 Stark Aerospace Inc.,3,274528630.0
 Seemann Composites LLC,5,274098190.0
 Colonna's Shipyard Inc.,3,273161630.0
@@ -539,11 +539,12 @@ Odyssey Systems Consulting Group,1,162265195.0
 Propper International Inc.,5,160569127.0
 Radiance Technologies,3,159981751.0
 AAR Manufacturing LLC,1,159784641.0
-Stantec Consulting Services Inc.,9,159332903.0
+Stantec Consulting Services Inc.,10,159332903.0
 IAP World Services Inc.,4,158875197.0
 Global Air Logistics and Training Aerospace Inc.,2,158753631.0
 Collins Engine Nozzles Inc.,3,158005093.0
 Peckham Vocational Industries Inc.,10,157951904.0
+Inland Dredging Co. LLC,8,157809201.0
 The Akana Group Inc.,1,157000000.0
 The National Nuclear Center of the Republic of Kazakhstan,1,156125500.0
 Talbert Manufacturing Inc.,1,155171315.0
@@ -574,7 +575,6 @@ Bethel Industries,1,148083623.0
 Eagle Integrated Services LLC,2,148000000.0
 "Symetrics Industries LLC, doing business as Extant Aerospace",1,147310777.0
 Federal Prison Industries Inc.,10,146851205.0
-Inland Dredging Co. LLC,7,146564201.0
 ASRC Federal Gulf State Contractors LLC,1,146291770.0
 Schuyler Line Navigation Co. LLC,11,146041506.0
 "Stratascor LLC, doing business as StratasCorp Technologies",2,145251598.0
@@ -864,7 +864,7 @@ Regan Technologies Corp.,1,89114024.0
 ElbitAmerica Inc.,1,89000000.0
 Programs Management Analytics & Technologies Inc.,1,89000000.0
 SupplyCore LLC,3,88750000.0
-Tetra Tech Inc.,21,88736275.0
+Tetra Tech Inc.,22,88736275.0
 "US Foods Inc., doing business as US Food Service Manassas",2,88487231.0
 Heartland Manufacturing Inc.,4,88298894.0
 Ole Tyme Produce,1,88138800.0
@@ -912,6 +912,7 @@ Defender Contracting & Construction 2 LLC,1,83308500.0
 Technomics Inc.,1,83255557.0
 Northup Grumman,1,83233096.0
 Western Marine Construction Inc.,6,83181000.0
+Vinyl Technology LLC,4,83103871.0
 SOFIS-TRG LLC,1,83058286.0
 "Air Center Helicopters, Inc.",1,82842593.0
 "Hive Group, LLC",1,82448871.0
@@ -1045,7 +1046,6 @@ Environmental Chemical Corporation,3,66362841.0
 M. A. Mortenson Co. doing business as Mortenson Construction,1,66069000.0
 HDR Architecture Inc.,5,66000000.0
 CIRCOR Naval Solutions LLC,3,65962795.0
-Vinyl Technology LLC,3,65803693.0
 Sysco Central Alabama,2,65510403.0
 Stellant Systems Inc.,5,65343221.0
 Altus Technology Solutions LLC,1,65285571.0
@@ -1149,6 +1149,7 @@ Defense Maritime Solutions Inc.,5,55722989.0
 Intertrade Ltd.,2,55661718.0
 U.S. Marine Management LLC,3,55607500.0
 Kodiak Electric Association Inc.,1,55600000.0
+FSCX Inc.,3,55572871.0
 Cox Construction Co.,2,55569777.0
 Industries for the Blind and Visually Impaired Inc.,3,55346093.0
 American Engineering Corp.,6,55302570.0
@@ -1587,6 +1588,7 @@ SyQwest LLC,3,36265204.0
 URSA Major Technologies Inc.,2,36215857.0
 ArmorSource LLC,2,36193551.0
 USVetServ LLC,1,36180000.0
+Avon Protection Systems Inc.,2,36155288.0
 Crowley Fuels LLC,1,36072482.0
 Training Resources Limited,1,36056405.0
 "Vigor Marine, LLC",2,36050551.0
@@ -1918,7 +1920,6 @@ Aleut O&M Services LLC,1,25900127.0
 Cyber Engineering and Technical Alliance LLC,1,25857935.0
 NATI-Maytag Group LLC,1,25850058.0
 AvKARE LLC,2,25830656.0
-FSCX Inc.,2,25829463.0
 MicroTechnologies LLC,3,25800000.0
 Fechheimer Brothers Co.,2,25774200.0
 Babington Technology Inc.,1,25760000.0
@@ -2009,7 +2010,7 @@ US Ecology Washington Inc.,2,24337303.0
 North Point Defense,1,24309175.0
 Tom Hammonds Enterprises,1,24221869.0
 The County of Harnett,2,24207047.0
-MSI Defense Solutions LLC,1,24186464.0
+MSI Defense Solutions LLC,2,24186464.0
 PROJECTXYZ Inc.,2,24185317.0
 TACG LLC,1,24167993.0
 Seqirus Inc.,1,24080075.0
@@ -2798,6 +2799,7 @@ M-K Construction Company Inc.,1,11670060.0
 Suvi Global Services LLC,1,11651544.0
 Fairwater Commercial Management LLC,1,11650000.0
 Innovative Technologies International Inc.,1,11637027.0
+TEC Solutions LLC,1,11627279.0
 Kallidus Technologies Inc.,1,11626300.0
 Solute,3,11600846.0
 Aerospace Maintenance Solutions LLC,1,11592723.0
@@ -3053,7 +3055,6 @@ BAE Space and Mission Systems Inc.,1,9847465.0
 L3 Communications Corp. Communication Systems West,1,9841809.0
 Vertosoft LLC,1,9837124.0
 The Survice Engineering Co. LLC,2,9833548.0
-Avon Protection Systems Inc.,1,9822600.0
 Data Intelligence LLC,2,9822016.0
 Head Inc.,1,9807249.0
 Marlin Construction Services Inc.,1,9805040.0
@@ -4238,7 +4239,7 @@ SMR Acquisition,1,0.0
 CMJV,1,0.0
 TechTrans International Inc.,2,0.0
 Wulco Inc. doing business as Jet Machine,1,0.0
-Military Systems Group Inc.,1,0.0
+Military Systems Group Inc.,2,0.0
 IMS Operations LLC,1,0.0
 TTL-CTI LLC,1,0.0
 AMA Diversified Construction Group,1,0.0
@@ -5879,3 +5880,23 @@ Yenrub Consulting Group LLC,1,0.0
 ECC Atlantic Construction LLC,1,0.0
 MACC Atlantic Constructors,1,0.0
 Jacobs Project Management Co.,1,0.0
+ACME Industrial Inc.,1,0.0
+Bayonne Drydock & Repair Corp.,1,0.0
+Oilkleen LLC,1,0.0
+BC Customs LLC,1,0.0
+C3 Energy Systems Inc.,1,0.0
+Defense Engineering Services,1,0.0
+Great Lakes Sound and Vibration Inc.,1,0.0
+GS Engineering Inc.,1,0.0
+J&R Tool Inc.,1,0.0
+Matbock LLC,1,0.0
+"Bigelow Family Holdings LLC, doing business as Mettle Ops",1,0.0
+"Hodges Transportation Inc., doing business as Nevada Automotive Test Center",1,0.0
+Parts Life Inc.,1,0.0
+Raglan LLC,1,0.0
+RCR Manufacturing Solutions LLC,1,0.0
+Sphere Brake Defense Inc.,1,0.0
+Tessa Two LLC,1,0.0
+United Dynamics Inc.,1,0.0
+Wagler Competition Products LLC,1,0.0
+Waltonen Engineering Inc.,1,0.0
