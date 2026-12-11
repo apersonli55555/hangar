@@ -44,7 +44,7 @@ Phillips 66 Co.,5,1556896727.0
 SRC Inc.,8,1540246577.0
 M1 Support Services LP,7,1527330727.0
 ASRC Federal Facilities Logistics,1,1525000000.0
-Dynetics Inc.,9,1503778372.0
+Dynetics Inc.,10,1503778372.0
 Cardinal Health,1,1500444621.0
 BP Products North America Inc.,3,1496697460.0
 Cummins Power Generation Inc.,3,1459000000.0
@@ -137,7 +137,7 @@ M. A. Mortenson Co.,2,647493320.0
 Core Tech-HDCC-Kajima LLC,5,646364521.0
 Global Military Products Inc.,2,639828024.0
 Heil Trailer International LLC,2,637712457.0
-Integration Innovation Inc.,5,624027339.0
+Integration Innovation Inc.,6,624027339.0
 UES Inc.,4,608999939.0
 Sodexo Management Inc.,5,608201138.42
 "US Foods Inc., doing business as US Foods-Lexington",1,603075000.0
@@ -255,7 +255,7 @@ Johnson Controls Building Automation Systems LLC,2,377998800.0
 Nakupuna Consulting LLC,3,377970268.0
 Senn Bros. Inc.,1,376050000.0
 TCS Alpha Security LLC,1,375000000.0
-Southwest Research Institute,13,373780782.0
+Southwest Research Institute,14,373780782.0
 Spectrum Healthcare Resources Inc.,2,373027112.0
 Federal Contracting Inc.,6,369218562.0
 "KPMG, LLP",1,368979915.0
@@ -527,7 +527,7 @@ Concordance Healthcare Solutions LLC,1,166716069.0
 Donjon Marine Co. Inc.,5,166314119.0
 Abbott Laboratories Inc.,2,166140796.0
 S.J. Amoroso Construction Co. LLC,1,166034000.0
-Standard Aero Inc.,6,166030308.0
+Standard Aero Inc.,7,166030308.0
 RAM-System GmbH,4,165576946.0
 Jones Lang Lasalle Americas Inc.,1,165000000.0
 J & J Contractors Inc.,2,164914000.0
@@ -1199,7 +1199,7 @@ Creare LLC,4,52336673.0
 La Casa Del Comionero,1,52060709.0
 Vectrus Systems Corps.,1,51983863.0
 Rigid Constructors LLC,2,51835859.0
-Concept Plus LLC,2,51715680.0
+Concept Plus LLC,3,51715680.0
 Karlas & Emmas Knits LLC,2,51634450.0
 Olsson Industrial Electric Inc.,2,51583267.0
 HSGS-Ameresco LLC,1,51572833.0
@@ -1477,7 +1477,7 @@ Poplicus Inc.,1,41550000.0
 Solute Inc.,1,41382793.0
 Harper Construction Company Inc.,1,41063828.0
 Avian Inc.,3,41049545.0
-Williams International Co. LLC,2,41000000.0
+Williams International Co. LLC,3,41000000.0
 Power Engineers Inc.,1,41000000.0
 International Communication Associates,1,41000000.0
 Diplomatic Language Services,1,41000000.0
@@ -1624,6 +1624,7 @@ JE Architects/Engineers PC,1,35000000.0
 FITT Scientific LLC,1,35000000.0
 RADISE International L.C.,1,35000000.0
 Ayuda Companies,1,35000000.0
+Solution Based Innovation,1,35000000.0
 Nisga’a Tek LLC,1,34994080.0
 University of Michigan,1,34989500.0
 Alutiiq Logistics & Maintenance Services LLC,1,34971201.0
@@ -2782,7 +2783,7 @@ Akima Systems Engineering,1,11809584.0
 Bidco Marine Group Inc.,1,11805780.0
 SOF Landing LLC,1,11799905.0
 "FRM Socks LLC, doing business as Fox River Mills",1,11796375.0
-CFD Research Corp.,2,11775415.0
+CFD Research Corp.,3,11775415.0
 Affolter Contracting Co. Inc.,2,11756279.0
 Fairwinds Technologies LLC,2,11744357.0
 Didlake Inc.,1,11737337.0
@@ -3821,10 +3822,10 @@ Trac9 LLC,1,0.0
 Dynepic Inc.,1,0.0
 CarahSoft Technology Corp.,1,0.0
 KUOG Corp.,3,0.0
-Engineering and Software System Solutions Inc.,2,0.0
+Engineering and Software System Solutions Inc.,3,0.0
 Bunker Supply Co. LLC,1,0.0
 Spee3d Inc.,1,0.0
-Stone Solutions and Research Collective LLC,2,0.0
+Stone Solutions and Research Collective LLC,3,0.0
 Taqtile Inc.,1,0.0
 Game Plan Tech LLC,1,0.0
 Solutions Through Innovative Technologies Inc.,1,0.0
@@ -3835,7 +3836,7 @@ Easy Aerial Inc.,1,0.0
 Sparkcognition Government Systems Inc.,1,0.0
 CourtAvenue LLC,1,0.0
 540.co LLC,1,0.0
-Renaissance Services Inc.,2,0.0
+Renaissance Services Inc.,3,0.0
 RJ Lee Group Inc.,1,0.0
 Quidient LLC,1,0.0
 VS Merlot LLC,1,0.0
@@ -5169,7 +5170,7 @@ Nikon AM Synergy Inc.,1,0.0
 Precision Additive Solutions Inc.,1,0.0
 Relativity Space Inc.,1,0.0
 Shepra Inc.,1,0.0
-Sintavia LLC,2,0.0
+Sintavia LLC,3,0.0
 Stratasys Direct Inc.,1,0.0
 Velo3D Inc.,1,0.0
 Fiber Business Solutions Group Inc.,2,0.0
@@ -5219,7 +5220,7 @@ SRM Group LLC doing business as VWI,1,0.0
 Strategic Medical Equipment Solutions,1,0.0
 Workplace Solutions Inc.,1,0.0
 LandTech Inc.,1,0.0
-Arctos Technology Solutions LLC,2,0.0
+Arctos Technology Solutions LLC,3,0.0
 Innoveering LLC,1,0.0
 Fontaine Consulting LLC,1,0.0
 International Trade Management Group LLC,1,0.0
@@ -5754,7 +5755,7 @@ Chromalloy Component Services Inc.,2,0.0
 Chromalloy San Diego Corp,1,0.0
 Jedco Inc.,1,0.0
 Paramount Machine Co. Inc.,1,0.0
-Bet Shemesh Engines Ltd.,2,0.0
+Bet Shemesh Engines Ltd.,3,0.0
 Schaeffler Aerospace Canada Inc.,1,0.0
 Turbochrome Ltd.,1,0.0
 PAS Technologies Inc.,1,0.0
@@ -5795,39 +5796,39 @@ Product Development Associates Inc.,1,0.0
 Simventions Inc.,1,0.0
 Systems & Processes Engineering Corp.,1,0.0
 PCI Aviation LLC,1,0.0
-Aerocore Technologies LLC,1,0.0
-Arc Space Innovation LLC,1,0.0
-Astro Mechanica Federal Corp.,1,0.0
-ATEC Inc.,1,0.0
+Aerocore Technologies LLC,2,0.0
+Arc Space Innovation LLC,2,0.0
+Astro Mechanica Federal Corp.,2,0.0
+ATEC Inc.,2,0.0
 "ATRX, Inc.",1,0.0
-Beehive Industries LLC,1,0.0
-Cornerstone Research Group Inc.,1,0.0
-Electric Propulsion Technologies LLC,1,0.0
-Exquadrum Inc.,1,0.0
-Frontera Space Inc.,1,0.0
-Hermeus Corp.,1,0.0
-Hybrid Aerospace Corp.,1,0.0
-Innovative Scientific Solutions Inc.,1,0.0
-JetCat Defense Inc.,1,0.0
-Jetoptera Inc.,1,0.0
-Systima Technologies Inc.,1,0.0
-Florida Turbine Technologies Inc.,1,0.0
-Mach Industries Inc.,1,0.0
-Maglev Aero Inc.,1,0.0
-Ozark Integrated Circuits Inc.,1,0.0
-Parabilis Space Technologies Inc.,1,0.0
-PBS Aerospace Inc.,1,0.0
-Polyrhythm Software LLC,1,0.0
-Safran Defense & Space Inc.,1,0.0
-Sparc Research LLC,1,0.0
-Spectral Energies LLC,1,0.0
-Strategic Technology Consulting LLC,1,0.0
-Streamline Automation LLC,1,0.0
-Technical Directions Inc.,1,0.0
-Velontra LLC,1,0.0
-Volund Manufacturing Inc.,1,0.0
-Whisper Aero Inc.,1,0.0
-Zulu Pods Inc.,1,0.0
+Beehive Industries LLC,2,0.0
+Cornerstone Research Group Inc.,2,0.0
+Electric Propulsion Technologies LLC,2,0.0
+Exquadrum Inc.,2,0.0
+Frontera Space Inc.,2,0.0
+Hermeus Corp.,2,0.0
+Hybrid Aerospace Corp.,2,0.0
+Innovative Scientific Solutions Inc.,2,0.0
+JetCat Defense Inc.,2,0.0
+Jetoptera Inc.,2,0.0
+Systima Technologies Inc.,2,0.0
+Florida Turbine Technologies Inc.,2,0.0
+Mach Industries Inc.,2,0.0
+Maglev Aero Inc.,2,0.0
+Ozark Integrated Circuits Inc.,2,0.0
+Parabilis Space Technologies Inc.,2,0.0
+PBS Aerospace Inc.,2,0.0
+Polyrhythm Software LLC,2,0.0
+Safran Defense & Space Inc.,2,0.0
+Sparc Research LLC,2,0.0
+Spectral Energies LLC,2,0.0
+Strategic Technology Consulting LLC,2,0.0
+Streamline Automation LLC,2,0.0
+Technical Directions Inc.,2,0.0
+Velontra LLC,2,0.0
+Volund Manufacturing Inc.,2,0.0
+Whisper Aero Inc.,2,0.0
+Zulu Pods Inc.,2,0.0
 Global Turbine Services Inc.,1,0.0
 3ReSen LLC,1,0.0
 acuCyber LLC,1,0.0
@@ -5900,3 +5901,6 @@ Tessa Two LLC,1,0.0
 United Dynamics Inc.,1,0.0
 Wagler Competition Products LLC,1,0.0
 Waltonen Engineering Inc.,1,0.0
+ATRX Inc.,1,0.0
+Blackhawk Aerospace Solutions LLC,1,0.0
+Howe Industries LLC,1,0.0
