@@ -1,6 +1,6 @@
 company,records,amount_usd
 Tyto Government Solutions Inc.,4,51410729273.0
-AmerisourceBergen Drug Corp.,3,15773111269.0
+AmerisourceBergen Drug Corp.,4,23343991910.0
 Alabama Institute for Deaf & Blind,2,15000000000.0
 Massachusetts Institute of Technology,1,12213406028.0
 Nationwide IT Services Inc.,2,11954273292.0
@@ -86,7 +86,7 @@ Metallus Inc.,1,995000000.0
 "Rio Tinto Services Inc., doing business as Rio Tinto Logistics",1,995000000.0
 AMTEC Corp.,3,987069113.0
 Mistral Inc,1,982000000.0
-Intrepid LLC,2,980256341.0
+Intrepid LLC,3,980256341.0
 Pacific Unlimited Inc.,1,980000000.0
 Kandor Manufacturing Inc.,6,967374115.0
 "Val-Pro Inc., doing business as Valley Fruit & Produce Co.",1,955500000.0
@@ -138,6 +138,7 @@ Core Tech-HDCC-Kajima LLC,5,646364521.0
 Global Military Products Inc.,2,639828024.0
 Heil Trailer International LLC,2,637712457.0
 Integration Innovation Inc.,6,624027339.0
+Renk America LLC,8,621958814.0
 UES Inc.,4,608999939.0
 Sodexo Management Inc.,5,608201138.42
 Carnegie Robotics LLC,1,605686173.0
@@ -192,6 +193,7 @@ Vantage Analytical LLC,1,499000000.0
 University of Alaska Fairbanks,1,499000000.0
 "Creation Gardens Inc., doing business as What Chefs Want",1,496849673.0
 American Electronic Warfare Associates Inc.,3,495213730.0
+Gentex Corp.,10,495113557.0
 Lovell Government Services Inc.,3,495000000.0
 ASRC Research and Technology Solutions LLC,1,494417401.0
 "US Foods Inc., doing business as US Foods - Los Angeles",3,491905612.0
@@ -264,7 +266,6 @@ DZSP 21 LLC,4,368119588.0
 "Labatt Institutional Supply Co., doing business as Labatt Food Service",4,367888672.0
 Integris Composites Inc.,1,367000000.0
 "Consigli Construction Co., Inc.",1,364872171.0
-Renk America LLC,7,364341980.0
 Vetjet Fuels LLC,2,362616036.0
 Christus Health,2,362441324.0
 Storz Endoscopy-America Inc.,1,361497591.0
@@ -280,9 +281,9 @@ BeaverFit North America LLC,1,350000000.0
 Modula S,1,350000000.0
 Defense Unicorns Inc.,1,350000000.0
 The Whiting-Turner Contracting Co.,20,349369454.0
-Gentex Corp.,9,349354229.0
 AAR Manufacturing Inc.,6,347191863.0
 RAND Corp.,1,345509959.0
+Propper International Inc.,6,345192583.0
 Maryland Industrial Trucks Inc.,2,341000000.0
 US Foods Montgomery,1,340774144.0
 WGL Energy Services Inc.,4,340524458.0
@@ -313,7 +314,7 @@ Conrad Shipyard LLC,9,314330893.0
 Detyens Shipyards Inc.,18,312385992.0
 Augustine Consulting Inc.,2,311935680.0
 Phoenix Defense Ventures LLC,2,310498639.0
-PeopleTec Inc.,4,309223292.0
+PeopleTec Inc.,5,309223292.0
 Noblis MSD LLC,1,309001623.0
 Vectrus Systems LLC,11,308541579.0
 Authentic8 Inc.,1,307723563.0
@@ -440,6 +441,7 @@ East Coast Repair & Fabrication LLC,9,210443900.0
 "BL Harbert International, LLC",1,207919569.0
 The Lane Construction Corp.,1,207849000.0
 Red One Medical Devices LLC,1,207833573.0
+MM Manufacturing LLC,4,207328135.0
 Nammo Pocal Inc.,2,205677100.0
 Donjon Marine Co. LLC,2,204703050.0
 Sunoco LLC,1,204164226.0
@@ -474,7 +476,6 @@ Clear Align LLC,1,199000000.0
 OptumHealth Care Solutions LLC,7,198866960.0
 "Indra Air Traffic, Inc.",1,198360000.0
 US Foods Raleigh,1,198260924.0
-MM Manufacturing LLC,3,197428135.0
 "Goodrich, a Raytheon Company",1,197241157.0
 Siemens Government Technologies,3,197226253.0
 MSI Defence Systems US LLC,1,197000000.0
@@ -540,7 +541,6 @@ Hardwire LLC,4,163336123.0
 Aurora Industries LLC,2,163178000.0
 Konecranes Nuclear Equipment and Services LLC,4,162667144.0
 Odyssey Systems Consulting Group,1,162265195.0
-Propper International Inc.,5,160569127.0
 Radiance Technologies,3,159981751.0
 AAR Manufacturing LLC,1,159784641.0
 Stantec Consulting Services Inc.,10,159332903.0
@@ -600,6 +600,7 @@ Hewlett Packard Enterprise Co.,6,141701021.0
 Walsh Construction Co. II LLC,3,141515713.0
 Garney Federal Inc.,1,141268687.0
 Sedna Digital Solutions LLC,9,141002471.0
+Structural Associates Inc.,4,140120910.0
 M-B Companies Inc.,1,139000000.0
 Eagle Safe Surfaces Colorado Inc.,1,139000000.0
 Omega Pipeline Co. LLC,2,138586789.0
@@ -822,6 +823,7 @@ GTA Containers LLC,1,94373584.0
 Inter-Coastal Electronics LLC,1,94362000.0
 PlaneWave Instruments Inc,1,94160000.0
 ENSCO Inc.,2,94145018.0
+Teva Pharmaceuticals USA Inc.,2,94018500.0
 The Janz Corp.,2,94000000.0
 Linde Gas & Equipment Inc.,1,94000000.0
 Guyco Inc.,1,93946000.0
@@ -990,6 +992,7 @@ Systems Products and Solutions Inc.,1,74792859.0
 Flatter Inc.,2,74786584.0
 General Constructors Inc. of the Quad Cities,2,74767418.0
 ISPA Technology LLC,2,74274672.0
+"DFA Dairy Brands Fluid LLC, doing business as PET Dairy",3,74250000.0
 Excel Garment Manufacturing Ltd.,2,74207600.0
 R4-Integration,1,74000000.0
 Monterey Technologies Inc.,1,73861604.0
@@ -1204,6 +1207,7 @@ SPARC Research LLC,2,52444179.0
 R.C. Construction Co. Inc.,1,52417000.0
 Creare LLC,4,52336673.0
 "Bowhead Enterprise, Science and Technology LLC",1,52174050.0
+AEF-Performance LLC,1,52116056.0
 La Casa Del Comionero,1,52060709.0
 Vectrus Systems Corps.,1,51983863.0
 Rigid Constructors LLC,2,51835859.0
@@ -1372,7 +1376,6 @@ ORC Industries Inc.,1,46403280.0
 Point Blank Enterprises,1,46399554.0
 DLX Enterprises LLC,1,46359788.0
 Spirit AeroSystems Inc.,3,46091220.0
-Teva Pharmaceuticals USA Inc.,1,46087497.0
 Chimes DC,1,46073926.0
 SSA Conventional Inc.,2,46072474.0
 Baxter Aerospace,1,46066300.0
@@ -1422,6 +1425,7 @@ Gentex Corporation,1,44755693.0
 Kearney and Co. P.C,1,44740571.0
 Valiant Government Services LLC,5,44738989.0
 LSI Inc.,1,44663738.0
+"Management Solutions L.C., doing business as EssTech Engineering",1,44551125.0
 Gideon Contracting LLC,6,44534908.0
 City Light & Power Inc.,2,44511436.0
 Cottonwood Inc.,1,44370000.0
@@ -1548,7 +1552,6 @@ C2 Alaska LLC,1,39000000.0
 Kampi Components Co. Inc.,2,38935309.0
 Hatalom Corp.,3,38922716.0
 EY Government Services LLC,1,38726635.0
-"DFA Dairy Brands Fluid LLC, doing business as PET Dairy",2,38625000.0
 Red Point Construction LLC,2,38609450.0
 Hiland Dairy Foods Co. LLC,1,38520000.0
 Beyond Vision Inc.,1,38339246.0
@@ -2068,7 +2071,6 @@ Microwave Power Products Inc.,1,23455500.0
 "K.R. Campbell Inc., doing business as Hot & Cold Supply",1,23400000.0
 Bio Response Solutions Inc.,1,23390000.0
 "Freeman Holdings of Oregan LLC, doing business as Million Air Medford",1,23349052.0
-Structural Associates Inc.,3,23293310.0
 Koniag IT Systems LLC,2,23262071.0
 Ponderosa Packaging Corp.,2,23226780.0
 Camgian Corp.,1,23197719.0
@@ -2196,6 +2198,7 @@ Reach Air Medical Services LLC,1,20685416.0
 Matrix Design Group Inc.,1,20681341.0
 Sun Test Systems Inc.,1,20678735.0
 "Owl International Inc., Global 1st Flagship",1,20652538.0
+Fabrique Nationale Nouvelle Herstal,1,20625208.0
 Divergent Technologies Inc.,1,20599963.0
 "Professional Contract Services, Inc.",1,20576632.0
 HME Construction Inc.,2,20575938.0
@@ -2277,6 +2280,7 @@ United Crane and Excavation,1,19817205.0
 ASJV LLC,1,19815070.0
 Verathon Inc.,1,19800000.0
 Virginia International Terminals LLC,1,19778309.0
+Cobham Advanced Electronic Solutions Systems LLC,1,19732531.0
 Atlas Painting and Sheeting Corp.,1,19690000.0
 Davis Memorial Goodwill Industries,1,19644897.0
 Brymak & Associates Inc.,1,19601556.0
@@ -2402,6 +2406,7 @@ Detyens Shipyards Inc,1,17443181.0
 Derco Aerospace Inc.,1,17427073.0
 Haydon Companies LLC,1,17419100.0
 Pacific Federal Solutions LLC,1,17418185.0
+Areté Associates,1,17406814.0
 EWR Radar Systems,1,17354000.0
 Maher & Associates LLC,1,17351831.0
 Weeks Marine LLC,1,17342700.0
@@ -4513,8 +4518,8 @@ Gulf Coast Builders LLP,1,0.0
 Gulf Coast Constructors LLC,1,0.0
 Kiewit U.S. Contractors Co.,1,0.0
 Archer Western Construction LLC,1,0.0
-Ascendancy One LLC,1,0.0
-Seventh Dimension LLC,1,0.0
+Ascendancy One LLC,2,0.0
+Seventh Dimension LLC,2,0.0
 "People, Technology and Processes LLC",1,0.0
 Skybridge Tactical LLC,1,0.0
 Trident Maritime Systems Inc.,1,0.0
@@ -5141,7 +5146,7 @@ Ami Expeditionary Healthcare LLC,1,0.0
 Atlas Advisors LLC,1,0.0
 Cart.com Inc.,1,0.0
 Dynamic Group LLC,1,0.0
-Global Dimensions LLC,1,0.0
+Global Dimensions LLC,2,0.0
 Liberation Technology Services Inc.,1,0.0
 Longview International Technology Solutions Inc.,1,0.0
 Metrea Special Aerospace ISR Inc.,1,0.0
@@ -5914,3 +5919,17 @@ Waltonen Engineering Inc.,1,0.0
 ATRX Inc.,1,0.0
 Blackhawk Aerospace Solutions LLC,1,0.0
 Howe Industries LLC,1,0.0
+Carestream Health Inc.,1,0.0
+BTS Software Solutions Inc.,1,0.0
+Check Defense LLC,1,0.0
+Cherokee Insights LLC,1,0.0
+D3 Air and Space Operations Inc.,1,0.0
+II Corps Consultants Inc.,1,0.0
+Morgan 6 LLC,1,0.0
+Tango 5 LLC,1,0.0
+The Tolliver Group Inc,1,0.0
+VxL Enterprises LLC,1,0.0
+Walsingham Group Inc.,1,0.0
+Photon Aflux LLC,1,0.0
+Signature Data Solutions LLC,1,0.0
+Koda Technologies Inc.,1,0.0
