@@ -1,131 +1,226 @@
 # Hangar: handoff
 
-Written 2026-12-21. Read this first if you're picking the project up, then
-`AGENTS.md` (rules for anyone changing the code) and `README.md` (architecture).
-
-## What Hangar is
-
-A free aerospace & defense investing research site, built by a high-school
-student who wants to become a long/short equity analyst.
+Written 2026-12-21 so a new assistant (or person) with no memory of earlier
+work can pick up exactly where it stopped. Read this, then `AGENTS.md` (rules
+for anyone changing the code) and `README.md` (architecture in depth).
 
 - **Live site:** https://apersonli55555.github.io/hangar/
-- **Code and data:** https://github.com/apersonli55555/hangar
-- Static HTML built by Python, hosted on GitHub Pages, updated twice a day by
-  GitHub Actions. No server, no database, no JavaScript, no paid data.
+- **Repository:** https://github.com/apersonli55555/hangar (branch `main`)
+- **Local folder:** `C:\Users\apers\Hangar` (Windows 11)
 
-## Status (2026-12-21)
+## 1. Project summary
 
-All three phases are built and live. The daily job has been running on its own;
-the last data update in `main` is 2026-12-19.
+Hangar is a free aerospace & defense investing research site, built by a
+high-school student who wants to become a fundamental long/short equity
+analyst and needs to explain every part of it in interviews. Each company page
+combines:
 
-| Phase | What it does | Status |
+1. **Contracts:** every Department of War (formerly Defense) contract
+   announcement of $7.5M or more, parsed from war.gov's daily text, matched to
+   the public company that won it, with totals by branch over time.
+2. **Backlog:** remaining performance obligations (RPO) and revenue from SEC
+   EDGAR's free XBRL "companyfacts" API, plus each award's size as a % of RPO
+   and revenue ("materiality").
+3. **Pitches:** timestamped long/short pitches that can't be rewritten
+   (SHA-256 fingerprints + Internet Archive copies), with valuation updates and
+   a score against SPY.
+
+**Tech:** Python 3.12.10 (standard library) + Jinja2 3.1.6 + pytest; static
+HTML/CSS (no JavaScript); GitHub Actions twice a day; GitHub Pages hosting.
+Git 2.56.0 (Windows, at `C:\Program Files\Git\cmd\git.exe`). No server, no
+database, no paid data, no special hardware.
+
+## 2. What was done, in order
+
+1. **Competitor research and Phase 1 plan.** Compared USAspending.gov (DoD data
+   delayed 90 days), GovTribe/HigherGov/GovWin (built for bidders), Quiver
+   Quantitative (closest overlap), Koyfin/TIKR, SumZero. Differentiator chosen:
+   same-week awards with tickers + materiality vs backlog + every number linked
+   to its source. Found that war.gov returns **HTTP 403** to honest automated
+   readers; its RSS feed works, so pages are read from Internet Archive copies.
+2. **Step 1a: parser.** `pipeline/parse.py` built against 12 real days saved in
+   `tests/fixtures/pages/`. Handles shared pools ("will compete for each order
+   of the $X"), each-company lists, corrections, two awards in one paragraph,
+   and malformed figures such as `$42,758,8967` (flagged, never read).
+3. **Step 1b: backfill and tickers.** 680 daily pages (Jan 2024 – Nov 2026)
+   downloaded through `pipeline/run.py backfill`. Repeated rounds of review on
+   real data added ~20 more parsing rules (e.g. "is being awarded", amounts in
+   a later sentence, single-company multiple-award ceilings such as a
+   $55,000,000,000 vehicle, repeated paragraphs on later days marked
+   `kind=repeat`). Flag rate fell from 26% to 1.7%. Ticker rules with effective
+   dates in `data/ticker_aliases.csv`.
+4. **Data audit.** `scripts/audit_sample.py` (44-record stratified sample),
+   `REVIEWING.md`, and a rule that holds any single firm amount of $10B+ for
+   human confirmation (`data/reviewed.csv` clears it; numbers are never edited).
+5. **Step 1c: website.** `pipeline/metrics.py` (definite vs potential vs
+   excluded), `pipeline/site.py`, Jinja2 templates in `site_src/`. Every amount
+   links to the archived page with a text fragment (`#:~:text=10,309,201`) that
+   highlights the figure. Checked at 375px and in dark mode.
+6. **Price data.** Stooq added a browser check; Tiingo, Massive/Polygon and
+   Alpha Vantage free tiers forbid public display (later also Twelve Data,
+   EODHD, Finnhub, FRED's S&P 500). Decision: no price data on the site; link
+   out to Yahoo Finance. A permission request to Tiingo was drafted.
+7. **Launch.** Project moved to `C:\Users\apers\Hangar`, Git installed via
+   winget, pushed to GitHub, Pages turned on, `HANGAR_CONTACT` secret added.
+8. **Phase 2 (backlog) and a visual redesign** were built in separate Claude
+   sessions and merged. `AGENTS.md` and `docs/phase2_task.md` were written so
+   other assistants (ChatGPT/Codex) follow the same rules.
+9. **Removing AI credit.** Earlier commits carried `Co-Authored-By: Claude`
+   lines. History was cleaned, Claude Code's attribution was turned off in the
+   author's global settings, and the repository was recreated on 2026-11-14
+   with clean history (old pull-request copies kept Claude in GitHub's
+   contributor list).
+10. **Second brief, phase (a): pitches.** `pipeline/pitch_returns.py` (score vs
+    SPY from typed-in prices), `scripts/valuation.py` (trailing-12-month EBITDA
+    from SEC filings), dated 2026-11-10 updates to HII, KTOS, LMT, NOC with
+    EV/EBITDA vs peers and company guidance. Codex reviewed the code; its four
+    findings (non-finite prices, alternate date spellings like `2026-W45-5`,
+    overlapping fiscal periods, near-match D&A periods) were fixed with tests.
+11. **CSS-only motion:** scroll reveal for every section (merged as PR #1 of
+    the recreated repo, 2026-11-13).
+12. **This handoff** (2026-12-21).
+
+## 3. Current status
+
+**Works (live):**
+- Daily job, twice a day Mon–Sat; last data commit in `main`: 2026-12-19.
+- Contracts: 708 daily pages, 14,525 records (2024-01-02 to 2026-12-16),
+  258 flagged for review (1.8%).
+- Backlog charts and materiality for the core tickers (LMT, RTX, NOC, GD, LHX,
+  BA, HII, GE, TDG, HWM, KTOS); TDG and HWM show "not reported in XBRL".
+- Five pitches (HII, KTOS, LMT, NOC long; GE short closed 2026-11-09), all
+  fingerprinted and archived; score sections live.
+- Tests: `python -m pytest -q` → **424 passed** (2026-12-21).
+
+**Half-done:**
+- Pitch scores show only the 2026-11-06 entry prices: no monthly prices typed
+  into `data/pitch_marks.csv` yet, so no returns are displayed.
+- Analytics: GoatCounter is wired into `site_src/templates/base.html` but off
+  (no `GOATCOUNTER_CODE`).
+- `data/reviewed.csv` is empty: the $10B+ amounts are still held back.
+- 14 ticker rules marked "(verify)" not yet checked against 10-K Exhibit 21.
+
+**Broken:** nothing known. Coverage gaps are listed in section 7.
+
+## 4. Key decisions (and rejected approaches)
+
+| Decision | Why | Rejected |
 |---|---|---|
-| 1. Contracts | Department of War daily contract announcements (≥ $7.5M) parsed into `data/awards.csv`, mapped to tickers, shown per company with totals by branch over time | Live: 708 daily pages, 14,525 records (Jan 2, 2024 to Dec 16, 2026), 258 flagged for review (1.8%) |
-| 2. Backlog | Remaining performance obligations (RPO) and revenue from SEC EDGAR; each award's size as % of RPO and revenue ("materiality") | Live; TDG and HWM show "not reported" (no RPO tag in XBRL) |
-| 3. Pitches | Five timestamped pitches (HII, KTOS, LMT, NOC long; GE short, closed), SHA-256 fingerprints, Internet Archive copies, dated updates with EV/sales, EV/EBITDA, guidance and price targets, scored against SPY | Live; score shows entry prices only so far (no monthly prices typed in yet) |
-| Design | "Flight line" redesign, CSS-only motion and scroll reveal | Merged (PR #1 of the recreated repo) |
+| Read war.gov pages from Internet Archive copies | war.gov answers 403 to bots; we never bypass bot protection | Spoofing a browser User-Agent (against the rules); USAspending as main source (90-day DoD delay) |
+| Every number links to its source, text fragment highlights it | User's core rule; tested in `tests/test_site.py` | Showing numbers without proof |
+| Never guess: empty field + `review_reasons` | A wrong number is worse than a missing one | Estimating or "fixing" government typos |
+| Definite vs potential vs excluded totals (`pipeline/metrics.py`) | Ceilings and IDIQ maximums dwarf real awards; contract value ≠ revenue | One combined total |
+| Shared pools never credited to one company | Would count the same dollars once per company | Splitting pools evenly |
+| No price data; Yahoo link-outs; pitch prices typed by hand | All free price APIs checked forbid public display | Stooq (browser check), Tiingo/Massive/Alpha Vantage (terms), IEX HIST (raw files, not official closes) |
+| Pitches locked by fingerprint, updates appended | A track record is only worth something if it can't be rewritten | Editable pitch text |
+| Stdlib + Jinja2 + pytest only; no JavaScript | Simple to explain, nothing to break, fast pages | Web frameworks, chart libraries, sortable JS tables |
+| SVG charts drawn in Python | No JavaScript, works on phones | Chart.js etc. |
+| Honest User-Agent from `HANGAR_CONTACT`; job refuses to run without it | war.gov/SEC/archive etiquette | Personal email in code |
+| No AI co-author lines; clean repo | The author shows the repo to interviewers | Keeping Claude in history |
 
-Tests: `python -m pytest -q` → 424 passed on 2026-12-21.
+## 5. Next steps (priority order)
 
-## What's next
+1. **Type in monthly pitch prices** (first Friday of each month): one line per
+   open pitch (HII, KTOS, LMT, NOC) plus SPY in `data/pitch_marks.csv`. See
+   `pitches/README.md`. Run the tests before pushing.
+2. **Turn on analytics:** create a GoatCounter account, add repo variable
+   `GOATCOUNTER_CODE`, run the workflow.
+3. **Confirm the $10B+ amounts** (`python -m scripts.review`) and add lines to
+   `data/reviewed.csv`; then do the 44-record audit (`REVIEWING.md`).
+4. **Verify the 14 "(verify)" ticker rules** against each parent's 10-K
+   Exhibit 21 (could be automated from SEC EDGAR).
+5. **Switch the bot identity** in `.github/workflows/daily.yml` from
+   `hangar-bot` to `github-actions[bot]` (`41898282+github-actions[bot]@users.noreply.github.com`).
+6. **Revisit pitches after Q4 2026 results** (late January 2027), as new dated
+   updates; check the Tiingo request status (`docs/tiingo_permission_request.md`).
 
-1. **Monthly pitch prices.** Add one line per open pitch plus SPY to
-   `data/pitch_marks.csv` about once a month (instructions in
-   `pitches/README.md`). Only the 2026-11-06 entry prices exist so far, so no
-   returns are shown yet.
-2. **Analytics.** GoatCounter is wired in but off: create a free account at
-   goatcounter.com, then add the repo variable `GOATCOUNTER_CODE`
-   (Settings → Secrets and variables → Actions → Variables).
-3. **Data audit.** Work through `REVIEWING.md`: the 44-record audit sample
-   (`python -m scripts.audit_sample`) and the $10B+ amounts held for human
-   confirmation (`python -m scripts.review`). `data/reviewed.csv` is still empty.
-4. **Ticker rules marked "(verify)".** 14 rules in `data/ticker_aliases.csv`
-   came from general knowledge; check each against the parent's 10-K
-   Exhibit 21 on SEC EDGAR.
-5. **Price data permission.** A request to Tiingo is drafted in
-   `docs/tiingo_permission_request.md` (status unknown: check whether it was sent).
-
-## Key decisions and why
-
-- **War.gov blocks bots, so we read Internet Archive copies.** We never get
-  around bot protection. The RSS feed lists the daily pages; the archive's copy
-  supplies the text. Every award links to both.
-- **Every number links to its source.** Clicking an award amount opens the
-  archived government page with that figure highlighted. Tests enforce source
-  links on every page.
-- **Never guess.** When a parsing rule can't extract a value cleanly, the field
-  stays empty and `review_reasons` says why. Typos in the government's text are
-  flagged, never "fixed".
-- **Contract value ≠ revenue.** Totals split *definite* awards from *potential*
-  (ceilings, maximums, new IDIQ contracts). Shared pools, repeats, corrections
-  and flagged records are never counted.
-- **No price data on the site.** The free price APIs checked (Tiingo,
-  Massive/Polygon, Alpha Vantage, Twelve Data, EODHD, Finnhub, FRED's S&P 500)
-  forbid public display. Awards link out to Yahoo Finance instead. Pitch returns
-  are calculated only from closing prices the author types in by hand.
-- **Pitches are locked.** Published text is fingerprinted; editing it fails the
-  tests and stops the site from updating. New thoughts go in dated
-  `## Update` / `## Closed` sections.
-- **Honest User-Agent with a project contact.** All SEC and archive requests
-  carry the `HANGAR_CONTACT` contact; the daily job refuses to run without it.
-- **Python standard library + Jinja2 + pytest only.** Easy to explain, nothing
-  to break.
-- **No AI co-author credit in commits.** Turned off in Claude Code's settings
-  on the author's computer; the repo was recreated on 2026-11-14 with clean
-  history.
-
-## How to run it
-
-Requirements: Python 3.12, Git. Any laptop works; no special hardware.
+## 6. How to run, build and test
 
 ```bash
-pip install -r requirements.txt                  # jinja2, pytest
-python -m pytest -q                              # all tests (run before every push)
+pip install -r requirements.txt                  # jinja2==3.1.6, pytest
+python -m pytest -q                              # all tests; run before every push
 python -m pipeline.run build                     # re-parse cached pages into data/*.csv
 python -m pipeline.site                          # build the website into site/
 python -m http.server 8765 --directory site      # preview at http://localhost:8765
+python -m pipeline.pitches check                 # verify locked pitch text
+python -m scripts.review                         # data-quality report
+python -m scripts.audit_sample                   # 44-record audit sample
 ```
 
-Commands that make network requests need the contact set first (PowerShell):
+Network commands need the contact first (PowerShell):
 
 ```powershell
 $env:HANGAR_CONTACT = "Hangar student research project, <project email>"
-python -m pipeline.run daily                     # fetch new announcements
-python -m pipeline.edgar fetch                   # refresh SEC data
+python -m pipeline.run daily                     # fetch new announcements, rebuild data
+python -m pipeline.edgar fetch                   # refresh SEC companyfacts (cached in data/edgar/, gitignored)
 python -m scripts.valuation LMT NOC              # trailing-12-month EBITDA with filing links
 ```
 
-GitHub Actions (`.github/workflows/daily.yml`) runs tests → fetch → build →
-site checks → commit data → deploy, twice a day Monday to Saturday. A failed
-step publishes nothing, and GitHub emails the repo owner.
+Note: `python -m pipeline.edgar fetch <TICKERS>` rewrites
+`data/edgar_companies.csv` with only the tickers given; for ad-hoc peers, use a
+scratch folder instead.
 
-## Secrets and settings (values not stored here: needs re-entry if the repo moves)
+**CI:** `.github/workflows/daily.yml` runs tests → fetch → build → site checks →
+commit `data/` → deploy to Pages, at 14:00 and 23:30 UTC Mon–Sat, and on
+"Run workflow". A failed step publishes nothing.
 
-| Name | Where | Needed for |
+**Workflow rules (from `AGENTS.md`):** branch + pull request to `main`, rebase
+first (the bot commits to `main`), user merges. No `Co-Authored-By` lines.
+
+## 7. Open questions and known issues
+
+- **36 business days with no archived announcement.** 28 are 2025-10-01 to
+  2025-11-11 (the government shutdown; pages resume 2025-11-12, not confirmed
+  officially). Two recent days are `waiting_for_archive`.
+- **258 flagged records (1.8%):** mostly no dollar figure in the source, an
+  agency as subject ("USTRANSCOM has awarded…"), or shared pools whose amount
+  changes "from $X to $Y".
+- **$51,384,801,016 Tyto Government Solutions award (2026-04-01)** looks like a
+  government typo; held back as "confirm against the source".
+- **Component makers (TDG, HWM) barely appear:** they sell through primes and
+  subcontracts aren't announced; the TransDigm subsidiary list is incomplete.
+- **`Gentex Corp.` deliberately unmapped:** the Pennsylvania helmet maker is
+  private; Nasdaq GNTX is an unrelated company.
+- **Pitch judgment calls:** NOC target $561 is above both EV/EBITDA
+  cross-checks ($491–543); KTOS is ~63x reported EBITDA, and its pitch says it's
+  wrong if 2027 operating income stays under $50M.
+- **Known tool quirks:** PowerShell here-strings and `-F -` mangled commit
+  messages (use a message file); asking Codex to run "python -m pytest" made it
+  read `-m` as a model flag (`The 'pytest' model is not supported…`): write
+  "run the tests with pytest" instead.
+- **Tiingo permission request:** unknown whether it was sent.
+
+## 8. Important files
+
+| Path | What it does |
+|---|---|
+| `pipeline/http.py` | `get()`: polite requests (2 s per host, 4 s for archive.org), honest User-Agent, gzip handling, stops on 403 |
+| `pipeline/sources.py` | `list_announcements()` (war.gov RSS), `list_archived_pages()` and `list_captures()` (archive CDX), `archived_copy()`, `raw_archive_url()` |
+| `pipeline/parse.py` | `parse_page()` → `split_awards()` → `parse_chunk()` / `split_parties()` / `parse_party()`; money, date and contract-number (PIID) rules; `review_reasons` vs `notes` |
+| `pipeline/run.py` | `backfill` / `daily` / `build` commands; `fetch()`, `mark_repeats()`, `apply_reviews()`, coverage calendar `us_federal_holidays()` |
+| `pipeline/tickers.py` | `TickerMapper.match(name, date)` using `data/ticker_aliases.csv`; joint ventures never mapped |
+| `pipeline/metrics.py` | `classify()` → definite / potential / excluded; `summarize()`, quarterly chart data |
+| `pipeline/edgar.py` | SEC companyfacts fetch and RPO/revenue extraction into `data/financials.csv`, `data/edgar_coverage.csv` |
+| `pipeline/site.py` | `build()`: all pages, `bar_chart_svg()`, `price_link()` (Yahoo link-outs), per-ticker CSVs |
+| `pipeline/pitches.py` | Pitch parsing, fingerprints (`sha256()`), `check()` / `record()` / `archive()` against `data/pitch_ledger.csv` |
+| `pipeline/pitch_returns.py` | `load_marks()` validates `data/pitch_marks.csv`; `score()` pitch return, SPY return, difference |
+| `scripts/valuation.py` | `ttm()` and `ebitda()`: trailing-12-month operating income + D&A from SEC filings, with links |
+| `scripts/review.py`, `scripts/audit_sample.py` | Data-quality report; stratified audit sample |
+| `site_src/templates/*.html`, `site_src/static/style.css` | Jinja2 templates and the single stylesheet (light/dark, CSS-only motion) |
+| `data/awards.csv` | One row per award (columns documented in `README.md`) |
+| `data/raw/<year>/*.html.gz` | Archived pages exactly as downloaded (re-parse without re-downloading) |
+| `data/ticker_aliases.csv`, `data/reviewed.csv`, `data/pitch_marks.csv` | Hand-maintained inputs |
+| `pitches/*.md` | The pitches (locked; add `## Update YYYY-MM-DD` sections only) |
+| `tests/` | 424 tests; `tests/fixtures/` holds real saved pages and SEC data |
+| `.github/workflows/daily.yml` | The twice-daily pipeline and deploy |
+| `AGENTS.md`, `README.md`, `REVIEWING.md`, `LAUNCH.md` | Rules for assistants, architecture, audit checklist, launch steps |
+
+## 9. Secrets and settings (names only: re-enter if the repo moves)
+
+| Name | Type / where | Used for |
 |---|---|---|
-| `HANGAR_CONTACT` | GitHub repo secret | Contact in the User-Agent for war.gov RSS, Internet Archive and SEC requests; the daily job stops without it |
-| `GOATCOUNTER_CODE` | GitHub repo variable (not set yet) | Privacy-friendly visitor counts |
+| `HANGAR_CONTACT` | GitHub Actions **secret** | Project contact in the User-Agent for war.gov RSS, Internet Archive and SEC requests; the daily job stops without it. Set it locally as an environment variable for network commands. |
+| `GOATCOUNTER_CODE` | GitHub Actions **variable** (not set yet) | Privacy-friendly analytics |
 | GitHub Pages source = "GitHub Actions" | Repo Settings → Pages | Publishing the site |
 
 No API keys, tokens, passwords or `.env` files are used or committed.
-
-## Open bugs and questions
-
-- **36 business days have no archived announcement.** 28 are the Oct 1 – Nov 11,
-  2025 government shutdown (pages resume Nov 12, 2025; not confirmed from an
-  official source). Two recent days are waiting for the archive's copy.
-- **258 flagged records (1.8%)** have no reliable headline amount or company;
-  most are genuine gaps in the source text.
-- **Component makers barely appear.** TDG and HWM sell mostly through prime
-  contractors; subcontracts are never announced, so contract data says little
-  about them. The TransDigm subsidiary list is also incomplete.
-- **`hangar-bot` commit identity.** The daily job signs data commits as
-  `hangar-bot@users.noreply.github.com`, which GitHub matches to an unrelated
-  account. Switching to `github-actions[bot]` is a one-line workflow change, not
-  done yet.
-- **Northrop's price target ($561) is above both EV/EBITDA cross-checks
-  ($491–543).** Noted in its 2026-11-10 update; worth revisiting with the
-  Q4 2026 results.
-- **Kratos' EV/EBITDA is about 63x** on reported numbers (adjusted EBITDA
-  excludes stock pay). Its pitch now says the call is wrong if 2027 operating
-  income stays under $50 million.
