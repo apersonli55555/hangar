@@ -12,10 +12,10 @@ Humana Government Business Inc.,1,7342637605.0
 TriWest Healthcare Alliance,1,6812165714.0
 United Launch Services LLC,5,6466737442.0
 Computable Insights LLC,2,5744000749.0
+Beyond New Horizons LLC,5,4579629653.0
 Owens and Minor Distribution Inc.,1,4500000000.0
 Jacobs Technology Inc.,8,4382949389.0
 S&K Aerospace LLC.,1,4300000000.0
-Beyond New Horizons LLC,4,4206973077.0
 "ASRC Federal Facilities Logistics LLC, as successor-in-interest to Science Applications International Corp.",8,3468500000.0
 "Oracle America, Inc.",1,3311000000.0
 Thalle Construction Co. Inc.,1,2872795350.0
@@ -313,7 +313,7 @@ Vitol Aviation Co.,2,320110777.0
 DATAMINR,1,317806746.0
 MVP Robotics Inc.,2,316500000.0
 PCCI Inc.,4,315000000.0
-Conrad Shipyard LLC,9,314330893.0
+Conrad Shipyard LLC,10,314330893.0
 Detyens Shipyards Inc.,18,312385992.0
 Augustine Consulting Inc.,2,311935680.0
 Phoenix Defense Ventures LLC,2,310498639.0
@@ -378,7 +378,7 @@ Hammar Lift Inc.,1,255000000.0
 Werres Corp.,1,255000000.0
 Assurance Technology Corp.,2,254206969.0
 BFBC LLC,2,252926000.0
-Bollinger Shipyards Lockport LLC,6,252171723.0
+Bollinger Shipyards Lockport LLC,7,252171723.0
 Vectrus Systems LLC.,1,252050925.0
 Pergravis LLC,2,250000000.0
 All Points Logistics,1,250000000.0
@@ -539,6 +539,7 @@ Standard Aero Inc.,7,166030308.0
 RAM-System GmbH,4,165576946.0
 Jones Lang Lasalle Americas Inc.,1,165000000.0
 J & J Contractors Inc.,2,164914000.0
+"Analex Corp., doing business as Arcfield",2,164136850.0
 Absher Construction Co.,4,163353668.0
 Hardwire LLC,4,163336123.0
 Aurora Industries LLC,2,163178000.0
@@ -1195,7 +1196,7 @@ Honeywell Aerospace Technologies,1,53866460.0
 Rio Grande Electric Cooperative Inc.,1,53863488.0
 Schutt Industries of Clintonville Wis. Inc.,1,53680993.0
 Koontz Electric Co. Inc.,2,53661192.0
-Birdon America Inc.,2,53574004.0
+Birdon America Inc.,3,53574004.0
 L-3 Communication Integrated Systems L.P.,2,53489989.0
 "Baxters North America Inc., doing business as The Wornick Co.",2,53308625.0
 "Canadian Commercial Corp., Ottawa",2,53145191.0
@@ -1204,7 +1205,6 @@ Gilbane Japan GK,2,53097051.0
 L3Technologies Inc.,1,52969729.0
 TDX International LLC,1,52862547.0
 B3 Enterprises LLC,3,52699385.0
-"Analex Corp., doing business as Arcfield",1,52636850.0
 Aery Aviation LLC,1,52621557.0
 Coastal Enterprises,2,52546624.0
 Waterman Transport Inc.,7,52478000.0
@@ -1284,7 +1284,7 @@ VWR International LLC,1,49500000.0
 HRL Laboratories LLC,3,49481829.0
 Qinetiq Inc.,1,49457500.0
 Hatalom,1,49300000.0
-Colonna’s Shipyard Inc.,5,49288975.0
+Colonna’s Shipyard Inc.,6,49288975.0
 Kato Engineering Inc.,1,49260781.0
 Kearney & Company PC,1,49238991.0
 Strategic ACI Inc.,1,49163047.0
@@ -1729,6 +1729,7 @@ Capps Shoe Co. LLC,2,32209189.0
 Mid Atlantic Technical and Executive Consulting LLC,2,32207614.0
 Justin J Reeves LLC,1,32169979.0
 Modern International Inc.,2,32169227.0
+Hutchinson Industries,1,31988598.0
 RIX Industries,1,31949367.0
 The Entwistle Co.,2,31908993.0
 QSA LLC,1,31859731.0
@@ -1778,6 +1779,7 @@ Abhe & Svoboda Inc.,2,30348805.0
 Original Footwear Manufacturing BR Inc.,1,30238042.0
 Interactive Process Technology LLC,3,30180473.0
 J & J and ALMS Mission Support Solutions LLC,1,30128837.0
+Old Harbor Solutions LLC,1,30124889.0
 Sunshine Aero Industries Inc.,1,30100000.0
 "Goodrich Corp., doing business as Collins Aerospace, Landing Systems",1,30045600.0
 "HDR Architecture, Inc.",1,30000000.0
@@ -1996,7 +1998,7 @@ Liberty Dynamic LLC,1,25000000.0
 Singularity Security Group,1,24999999.0
 The HON Co. LLC,1,24997559.0
 Hyman Brickle & Son Inc.,2,24974236.0
-ReconCraft LLC,2,24960408.0
+ReconCraft LLC,3,24960408.0
 California Department of Rehabilitation,1,24953206.0
 Stellar Sciences LLC,1,24940816.0
 Mercury Missions Systems LLC.,1,24926631.0
@@ -2052,6 +2054,7 @@ Ecology Mir Group LLC,4,23986548.0
 Brice Engineering LLC,2,23977398.0
 Micro Systems Inc.,1,23971170.0
 LeoLabs Federal Inc.,2,23958909.0
+Silver Eagle Manufacturing Co.,1,23942127.0
 PWS Inc.,1,23893747.0
 R.J. Zavoral & Sons Inc.,1,23872642.0
 Diversified Service Contracting Inc.,2,23852682.0
@@ -2145,6 +2148,7 @@ NOREAS Inc.,1,21977162.0
 Perry Management Corp of South Dakota LLC,1,21973319.0
 ASRC Federal Gulf State Constructors LLC,2,21972572.0
 ASRC Federal Gulf State Constructors LLC.,1,21969365.0
+Schutt Industries,1,21966580.0
 Sprague Operating Resources LLC,1,21955339.0
 Wright Tool Company LLC,1,21947788.0
 IDS International LLC,3,21917139.0
@@ -2153,6 +2157,7 @@ Valiant Government Services,4,21913881.0
 Alltech Engineering Corp.,2,21836260.0
 "Brown International Corp., doing business as AAR Integrated Technologies",1,21809681.0
 HGS LLC,2,21771340.0
+First Division Consulting Inc.,1,21714697.0
 "Freeman Holding, doing business as Million Air Topeka",1,21713411.0
 "Travis Association for the Blind, doing business as The Lighthouse for the Blind",1,21665041.0
 Elk Solutions LLC,1,21579984.0
@@ -2667,7 +2672,7 @@ Sardi's Catering Inc.,1,13813219.0
 Orion Marine Construction,1,13771750.0
 Point Blank Enterprises Inc.,2,13771606.0
 Protagonist Technology LLC,1,13761917.0
-TAI Holdings Inc.,1,13742900.0
+TAI Holdings Inc.,2,13742900.0
 Fairlead Boatworks Inc.,4,13722950.0
 IntelliDyne LLC,1,13707088.0
 Sysco Montana Inc.,1,13695844.0
@@ -3628,7 +3633,7 @@ Strategic Technology Institute Inc.,1,0.0
 Toll Remote Logistics Party Ltd.,1,0.0
 TranLogistics LLC,1,0.0
 Verbrugge Zeeland Terminals B.V.,1,0.0
-"Gravois Aluminum Boats LLC, doing business as Metal Shark",1,0.0
+"Gravois Aluminum Boats LLC, doing business as Metal Shark",2,0.0
 Pine Bluff Sand and Gravel,1,0.0
 EA Engineering Science and Technology Inc.,1,0.0
 AMP United LLC,6,0.0
@@ -4263,7 +4268,7 @@ Ultimate Knowledge Corp.,1,0.0
 Colonna's Shipyard West LLC,1,0.0
 "Oahu, Hawaii",1,0.0
 "Highmark Marine Fabrication, LLC",1,0.0
-Neal Technical Innovations LLC,1,0.0
+Neal Technical Innovations LLC,2,0.0
 Levi Mason Industrial Inc.,1,0.0
 "Bremerton, Washington",1,0.0
 Standard Ship Repair/Standard Inspection Services,1,0.0
@@ -5118,10 +5123,10 @@ American Structurepoint Inc.,1,0.0
 Atlantic Fabrication & Boiler Services Inc.,4,0.0
 Bay Ship & Yacht Co.,2,0.0
 Fraser Industries,1,0.0
-JT Marine Inc.,2,0.0
+JT Marine Inc.,3,0.0
 Metal Trades LLC,2,0.0
 Murtech Inc.,1,0.0
-Platypus Marine Inc.,2,0.0
+Platypus Marine Inc.,3,0.0
 Yank Marine Services LLC,1,0.0
 Hanwha Ocean Co. Ltd.,1,0.0
 Heavy Engineering Industries and Shipbuilding Company K.S.C,2,0.0
@@ -5317,8 +5322,8 @@ Knuckles Williams Contracting Inc.,1,0.0
 Ghostworks Marine Inc.,1,0.0
 Ribcraft USA LLC,1,0.0
 St. Johns Ship Building Inc.,1,0.0
-Structural Composites Inc.,1,0.0
-The Whiskey Project Group USA LLC,1,0.0
+Structural Composites Inc.,2,0.0
+The Whiskey Project Group USA LLC,2,0.0
 "ATX Capital Partners, ATX Defense",1,0.0
 Beryllium Infosec,1,0.0
 "Broadstone Tech., doing business as Cytex Inc.",1,0.0
@@ -5959,3 +5964,25 @@ Ohishi Construction Co. Ltd.,1,0.0
 "Sankyo Reinetsu Co., Ltd.",1,0.0
 Suya Corp.,1,0.0
 TOA Corp.,1,0.0
+American Marine Engineering Services LLC,1,0.0
+Blount Boats Inc.,1,0.0
+Derektor Shipyards,1,0.0
+Eastern Shipbuilding Group Inc.,1,0.0
+Gulf Coast Tactical LA LLC,1,0.0
+Inventech Marine Solutions LLC,1,0.0
+Lake Assault Boats Inc.,1,0.0
+Maritime Applied Physics Corp.,1,0.0
+Master Boat Builders Inc.,1,0.0
+Metal Craft Marine Inc.,1,0.0
+New Pacific Industries LLC,1,0.0
+Rozema’s Boat Works Inc.,1,0.0
+Safe Boats International LLC,1,0.0
+SciTeach Services Inc.,1,0.0
+Senesco Marine LLC,1,0.0
+Signet Maritime Corp.,1,0.0
+Silver Ships Inc.,1,0.0
+Snow and Co. Inc.,1,0.0
+St. John’s Ship Building Inc.,1,0.0
+Willard Marine Inc.,1,0.0
+Derecktor Fort Pierce LLC,1,0.0
+"Ice Floe LLC, doing business as Nichols Brothers Boat Builders",1,0.0
