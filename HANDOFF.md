@@ -1,7 +1,7 @@
 # Hangar: handoff
 
-Written 2026-12-21 so a new assistant (or person) with no memory of earlier
-work can pick up exactly where it stopped. Read this, then `AGENTS.md` (rules
+Written 2026-12-21, last updated 2026-12-27, so a new assistant (or person)
+with no memory of earlier work can pick up exactly where it stopped. Read this, then `AGENTS.md` (rules
 for anyone changing the code) and `README.md` (architecture in depth).
 
 - **Live site:** https://apersonli55555.github.io/hangar/
@@ -83,14 +83,17 @@ database, no paid data, no special hardware.
 ## 3. Current status
 
 **Works (live):**
-- Daily job, twice a day Mon–Sat; last data commit in `main`: 2026-12-19.
-- Contracts: 708 daily pages, 14,525 records (2024-01-02 to 2026-12-16),
-  258 flagged for review (1.8%).
+- Daily job, twice a day Mon–Sat; last data commit in `main` when checked on
+  2026-12-27: 2026-12-26.
+- Contracts: 711 daily pages, 14,671 records (2024-01-02 to 2026-12-23),
+  262 flagged for review (1.8%). These grow with every daily run.
 - Backlog charts and materiality for the core tickers (LMT, RTX, NOC, GD, LHX,
   BA, HII, GE, TDG, HWM, KTOS); TDG and HWM show "not reported in XBRL".
 - Five pitches (HII, KTOS, LMT, NOC long; GE short closed 2026-11-09), all
   fingerprinted and archived; score sections live.
-- Tests: `python -m pytest -q` → **424 passed** (2026-12-21).
+- Tests: **424 passed** (2026-12-27), after building the site with
+  `python -m pipeline.site`. On a fresh clone `site/` doesn't exist yet, so the
+  site checks are skipped and pytest reports **205 passed, 5 skipped**.
 
 **Half-done:**
 - Pitch scores show only the 2026-11-06 entry prices: no monthly prices typed
@@ -138,9 +141,9 @@ database, no paid data, no special hardware.
 
 ```bash
 pip install -r requirements.txt                  # jinja2==3.1.6, pytest
-python -m pytest -q                              # all tests; run before every push
 python -m pipeline.run build                     # re-parse cached pages into data/*.csv
 python -m pipeline.site                          # build the website into site/
+python -m pytest -q                              # all tests; build the site first or its checks are skipped
 python -m http.server 8765 --directory site      # preview at http://localhost:8765
 python -m pipeline.pitches check                 # verify locked pitch text
 python -m scripts.review                         # data-quality report
@@ -169,10 +172,11 @@ first (the bot commits to `main`), user merges. No `Co-Authored-By` lines.
 
 ## 7. Open questions and known issues
 
-- **36 business days with no archived announcement.** 28 are 2025-10-01 to
+- **37 business days with no archived announcement** (36 on 2026-12-21).
+  28 are 2025-10-01 to
   2025-11-11 (the government shutdown; pages resume 2025-11-12, not confirmed
   officially). Two recent days are `waiting_for_archive`.
-- **258 flagged records (1.8%):** mostly no dollar figure in the source, an
+- **262 flagged records (1.8%):** mostly no dollar figure in the source, an
   agency as subject ("USTRANSCOM has awarded…"), or shared pools whose amount
   changes "from $X to $Y".
 - **$51,384,801,016 Tyto Government Solutions award (2026-04-01)** looks like a
@@ -211,7 +215,7 @@ first (the bot commits to `main`), user merges. No `Co-Authored-By` lines.
 | `data/raw/<year>/*.html.gz` | Archived pages exactly as downloaded (re-parse without re-downloading) |
 | `data/ticker_aliases.csv`, `data/reviewed.csv`, `data/pitch_marks.csv` | Hand-maintained inputs |
 | `pitches/*.md` | The pitches (locked; add `## Update YYYY-MM-DD` sections only) |
-| `tests/` | 424 tests; `tests/fixtures/` holds real saved pages and SEC data |
+| `tests/` | 424 tests (once the site is built); `tests/fixtures/` holds real saved pages and SEC data |
 | `.github/workflows/daily.yml` | The twice-daily pipeline and deploy |
 | `AGENTS.md`, `README.md`, `REVIEWING.md`, `LAUNCH.md` | Rules for assistants, architecture, audit checklist, launch steps |
 
