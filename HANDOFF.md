@@ -173,9 +173,9 @@ first (the bot commits to `main`), user merges. No `Co-Authored-By` lines.
 ## 7. Open questions and known issues
 
 - **37 business days with no archived announcement** (36 on 2026-12-21).
-  28 are 2025-10-01 to
-  2025-11-11 (the government shutdown; pages resume 2025-11-12, not confirmed
-  officially). Two recent days are `waiting_for_archive`.
+  28 are 2025-10-01 to 2025-11-11 (the government shutdown; pages resume
+  2025-11-12, not confirmed officially). The newest is 2026-12-24. No page is
+  `waiting_for_archive` as of 2026-12-27.
 - **262 flagged records (1.8%):** mostly no dollar figure in the source, an
   agency as subject ("USTRANSCOM has awarded…"), or shared pools whose amount
   changes "from $X to $Y".
