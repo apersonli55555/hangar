@@ -2,6 +2,7 @@ company,records,amount_usd
 Tyto Government Solutions Inc.,4,51410729273.0
 AmerisourceBergen Drug Corp.,4,23343991910.0
 Alabama Institute for Deaf & Blind,2,15000000000.0
+TriWest Healthcare Alliance,2,13896000874.0
 Massachusetts Institute of Technology,1,12213406028.0
 Nationwide IT Services Inc.,2,11954273292.0
 C5MI Insight LLC,2,11930670028.0
@@ -9,7 +10,6 @@ Pueo Business Solutions LLC,1,11930670028.0
 "Dell Federal Systems, L.P.",1,9690000000.0
 Cardinal Health 200 LLC,1,9000000000.0
 Humana Government Business Inc.,1,7342637605.0
-TriWest Healthcare Alliance,1,6812165714.0
 United Launch Services LLC,5,6466737442.0
 Computable Insights LLC,2,5744000749.0
 Beyond New Horizons LLC,5,4579629653.0
@@ -453,6 +453,7 @@ Sunoco LLC,1,204164226.0
 Benco Dental Supply Co.,2,202590000.0
 Frank M. Gargiulo & Son Inc.,1,202286703.0
 X-Bow Launch Systems Inc.,2,201155377.0
+Curtin Maritime Corp.,11,200807405.0
 Hutchinson Industries Inc.,2,200616231.0
 EnerSys Advanced Systems,1,200564422.0
 Greenfield Engineering Corp.,2,200031838.0
@@ -492,7 +493,6 @@ Kiewit Infrastructure Co.,1,192844000.0
 Loc Performance Products LLC,5,192653954.0
 Hologic Sales and Service LLC,2,188301460.0
 "Korte Construction Co., doing business as The Korte Co.",7,187955994.0
-Curtin Maritime Corp.,10,187719258.0
 Phoenix Air Group Inc.,3,187469360.9
 Prism Maritime LLC,5,186731342.0
 Repkon USA - Defense LLC,2,186659372.0
@@ -652,7 +652,7 @@ Valneva USA Inc.,2,124683821.0
 Raft LLC,2,124065514.0
 Plateau Software Inc.,3,124000000.0
 Cruz Associates Inc.,2,123767152.0
-Abacus Technology Corp.,1,123736733.0
+Abacus Technology Corp.,2,123736733.0
 Applied Research Solutions,2,123606673.0
 Planned Systems International Inc.,3,123467235.0
 VideoRay LLC,2,123420435.0
@@ -1076,6 +1076,7 @@ NORESCO LLC,2,64426500.0
 Filius Corp.,1,64300484.0
 9Line LLC,1,64165507.0
 FEDITC LLC,1,64147277.0
+Miramar Energy LLC,1,64140203.0
 CTI Companies LLC,2,63998177.39
 United Crane & Excavation Inc.,1,63966205.0
 QED Systems Inc.,11,63881253.0
@@ -1538,6 +1539,7 @@ Jianas Brothers Packaging Co.,1,39791400.0
 J&J Maintenance Inc.,5,39720792.0
 SGS LLC,3,39698236.0
 Goodyear Tire & Rubber Co.,2,39659590.0
+Science & Technology Corp.,1,39642389.0
 Platform Systems Inc.,2,39602454.0
 SND Manufacturing Ltd.,3,39529047.0
 "IrvinGQ Ltd., Llangeinor",2,39507571.0
@@ -2140,6 +2142,7 @@ F & R Construction Group Inc.,1,22274324.0
 TAC Industries,1,22203800.0
 University of Hawaii,2,22191406.0
 KGN Support Services LLC,1,22189297.0
+Fairwater Commercial Management LLC,2,22145000.0
 Lupini Construction Inc.,1,22102053.0
 Air Cruisers Co. LLC,1,22101751.0
 "Technautix, Corp.",1,22098896.0
@@ -2327,6 +2330,7 @@ NetCentric Technology LLC,1,19277076.0
 CW Resources Inc.,1,19240788.0
 Promethean General Contractors LLC,2,19231671.0
 The SURVICE Engineering Company LLC,1,19163162.0
+Starrag Inc.,1,19133465.0
 Alutiiq Commercial Enterprises LLC,1,19122528.0
 Precision Build Solutions,1,19112957.0
 Onshore Materials LLC,1,19086959.0
@@ -2840,7 +2844,6 @@ Stryten Manufacturing LLC,1,11695843.0
 Aircraft Wheel and Brake LLC,1,11673740.0
 M-K Construction Company Inc.,1,11670060.0
 Suvi Global Services LLC,1,11651544.0
-Fairwater Commercial Management LLC,1,11650000.0
 Innovative Technologies International Inc.,1,11637027.0
 TEC Solutions LLC,1,11627279.0
 Kallidus Technologies Inc.,1,11626300.0
@@ -4077,7 +4080,7 @@ By Light Professional IT Services LLC,1,0.0
 ITility LLC,1,0.0
 Tantus Technologies Inc.,1,0.0
 iGov Technologies Inc.,3,0.0
-Business Integra Technology Solutions Inc.,1,0.0
+Business Integra Technology Solutions Inc.,2,0.0
 Alamo City Engineering Services Inc.,1,0.0
 CompQsoft,1,0.0
 Harmonia Holdings Group LLC,1,0.0
@@ -6000,3 +6003,6 @@ RedSky LLC,1,0.0
 G2S Corp.,1,0.0
 SpatialGIS LLC,1,0.0
 Federated IT Inc.,1,0.0
+Innovation Pathways LLC,1,0.0
+NOU Systems Inc.,1,0.0
+CORE4CE LLC,1,0.0
