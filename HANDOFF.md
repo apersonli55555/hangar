@@ -81,6 +81,8 @@ database, no paid data, no special hardware.
 12. **This handoff** (2026-12-21).
 13. **Bot identity** (2026-12-31): the daily job now commits as
     `github-actions[bot]`, GitHub's own bot account, instead of `hangar-bot`.
+14. **First monthly pitch prices** (2026-12-31): closes for 2026-12-04 added to
+    `data/pitch_marks.csv`, so the four open pitches show returns against SPY.
 
 ## 3. Current status
 
@@ -98,8 +100,8 @@ database, no paid data, no special hardware.
   site checks are skipped and pytest reports **205 passed, 5 skipped**.
 
 **Half-done:**
-- Pitch scores show only the 2026-11-06 entry prices: no monthly prices typed
-  into `data/pitch_marks.csv` yet, so no returns are displayed.
+- Pitch scores run through 2026-12-04. The next monthly prices are due in
+  January 2027 (section 5).
 - Analytics: GoatCounter is wired into `site_src/templates/base.html` but off
   (no `GOATCOUNTER_CODE`).
 - `data/reviewed.csv` is empty: the $10B+ amounts are still held back.
@@ -128,7 +130,7 @@ database, no paid data, no special hardware.
 1. **Type in monthly pitch prices** (first Friday of each month): one line per
    open pitch (HII, KTOS, LMT, NOC) plus SPY in `data/pitch_marks.csv`. See
    `pitches/README.md`. Run the tests before pushing. December (2026-12-04) is
-   still missing. The first Friday of January 2027 is New Year's Day (market
+   done. The first Friday of January 2027 is New Year's Day (market
    closed), so use another trading day, such as Monday 2027-01-04.
 2. **Turn on analytics:** create a GoatCounter account, add repo variable
    `GOATCOUNTER_CODE`, run the workflow.

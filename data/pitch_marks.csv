@@ -5,3 +5,8 @@ date,ticker,close_usd,source,source_url
 2026-11-06,LMT,567.08,"Yahoo Finance, as stated in the pitch",
 2026-11-06,NOC,525.01,"Yahoo Finance, as stated in the pitch",
 2026-11-06,GE,323.24,"Yahoo Finance, as stated in the pitch",
+2026-12-04,SPY,728.08,StockAnalysis historical prices (Close),https://stockanalysis.com/etf/spy/history/
+2026-12-04,HII,315.12,StockAnalysis historical prices (Close),https://stockanalysis.com/stocks/hii/history/
+2026-12-04,KTOS,30.89,StockAnalysis historical prices (Close),https://stockanalysis.com/stocks/ktos/history/
+2026-12-04,LMT,627.11,StockAnalysis historical prices (Close),https://stockanalysis.com/stocks/lmt/history/
+2026-12-04,NOC,586.80,StockAnalysis historical prices (Close),https://stockanalysis.com/stocks/noc/history/
