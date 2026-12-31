@@ -79,6 +79,8 @@ database, no paid data, no special hardware.
 11. **CSS-only motion:** scroll reveal for every section (merged as PR #1 of
     the recreated repo, 2026-11-13).
 12. **This handoff** (2026-12-21).
+13. **Bot identity** (2026-12-31): the daily job now commits as
+    `github-actions[bot]`, GitHub's own bot account, instead of `hangar-bot`.
 
 ## 3. Current status
 
@@ -122,16 +124,17 @@ database, no paid data, no special hardware.
 
 1. **Type in monthly pitch prices** (first Friday of each month): one line per
    open pitch (HII, KTOS, LMT, NOC) plus SPY in `data/pitch_marks.csv`. See
-   `pitches/README.md`. Run the tests before pushing.
+   `pitches/README.md`. Run the tests before pushing. December (2026-12-04) is
+   still missing. The first Friday of January 2027 is New Year's Day (market
+   closed), so use another trading day, such as Monday 2027-01-04.
 2. **Turn on analytics:** create a GoatCounter account, add repo variable
    `GOATCOUNTER_CODE`, run the workflow.
 3. **Confirm the $10B+ amounts** (`python -m scripts.review`) and add lines to
    `data/reviewed.csv`; then do the 44-record audit (`REVIEWING.md`).
 4. **Verify the 14 "(verify)" ticker rules** against each parent's 10-K
-   Exhibit 21 (could be automated from SEC EDGAR).
-5. **Switch the bot identity** in `.github/workflows/daily.yml` from
-   `hangar-bot` to `github-actions[bot]` (`41898282+github-actions[bot]@users.noreply.github.com`).
-6. **Revisit pitches after Q4 2026 results** (late January 2027), as new dated
+   Exhibit 21 (could be automated from SEC EDGAR). Needs access to `sec.gov`
+   and `HANGAR_CONTACT` set; the cloud session of 2026-12-31 had neither.
+5. **Revisit pitches after Q4 2026 results** (late January 2027), as new dated
    updates; check the Tiingo request status (`docs/tiingo_permission_request.md`).
 
 ## 6. How to run, build and test
